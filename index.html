@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Design: Northfield Coaching | One-Page Website Example</title>
+<meta name="description" content="Sample one-page website design for a coaching business. Built to turn visitors into booked calls.">
+<style>
+:root{--ink:#14213d;--accent:#e07a1f;--bg:#faf8f4;--card:#fff;--mute:#5b6478}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.banner{background:var(--ink);color:#fff;text-align:center;padding:8px 12px;font-size:.85rem}
+header{padding:18px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:1.2rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:14px 26px;border-radius:8px;font-weight:700}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.hero{padding:70px 0 60px}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;max-width:700px}
+.hero p{font-size:1.2rem;color:var(--mute);max-width:600px;margin:18px 0 28px}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+section{padding:56px 0}
+h2{font-size:1.8rem;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border-radius:12px;padding:26px;box-shadow:0 2px 10px rgba(20,33,61,.07)}
+.card h3{margin-bottom:8px}
+.card p{color:var(--mute)}
+.steps{counter-reset:s}
+.steps .card::before{counter-increment:s;content:counter(s);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:12px}
+.quote{font-size:1.15rem;font-style:italic}
+.quote small{display:block;margin-top:10px;font-style:normal;color:var(--mute)}
+.cta{background:var(--ink);color:#fff;text-align:center;border-radius:16px;padding:50px 20px}
+.cta p{margin:12px 0 24px;opacity:.85}
+footer{padding:30px 0;color:var(--mute);font-size:.85rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="banner">Sample design by AInnovation. All names and text below are placeholders to show what your site could look like.</div>
+<header><div class="wrap"><div class="logo">Northfield Coaching</div><a class="btn" href="#book">Book a free call</a></div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<h1>Stop guessing your next move. Get a clear plan in 30 days.</h1>
+<p>One-on-one coaching for owners who are busy, stuck and ready to grow, without adding more hours to the week.</p>
+<div class="btns"><a class="btn" href="#book">Book a free 20-minute call</a><a class="btn ghost" href="#how">See how it works</a></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+<h2>How I can help</h2>
+<div class="grid">
+<div class="card"><h3>Strategy Session</h3><p>One focused 90-minute session to map your goals, your blockers and your next three moves.</p></div>
+<div class="card"><h3>Monthly Coaching</h3><p>Four sessions a month plus email support so you keep moving and stay accountable.</p></div>
+<div class="card"><h3>Team Workshop</h3><p>A half-day workshop that gets your team aligned on priorities and a shared plan.</p></div>
+</div></div></section>
+
+<section id="how"><div class="wrap">
+<h2>Simple to get started</h2>
+<div class="grid steps">
+<div class="card"><h3>Book a free call</h3><p>Tell me what you want to change. No pressure, no pitch.</p></div>
+<div class="card"><h3>Get your plan</h3><p>We agree a clear plan with milestones you can measure.</p></div>
+<div class="card"><h3>Make progress</h3><p>Regular sessions keep you on track until the goal is reached.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>What clients say</h2>
+<div class="grid">
+<div class="card quote">"Sample testimonial text goes here, in the client's own words."<small>Client name, business (sample)</small></div>
+<div class="card quote">"A second short testimonial adds trust and shows real results."<small>Client name, business (sample)</small></div>
+</div></div></section>
+
+<section id="book"><div class="wrap"><div class="cta">
+<h2>Ready for a clear plan?</h2>
+<p>Book a free 20-minute call. If it's not a fit, I'll point you to someone who is.</p>
+<a class="btn" href="mailto:hello@example.com?subject=Free%20call">Book your free call</a>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">Sample design. Want one like it for your business? Email the address on the message that brought you here.</div></footer>
+</body>
+</html>
